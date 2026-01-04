@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=bike
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ scooter\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=brandNme\ price\ id\ engine
+comment1.target=bike(java.lang.String,\ int,\ int,\ int)
+comment2.params=
+comment2.target=double\ biketax()
+numComments=3
